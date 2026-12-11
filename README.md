@@ -1,44 +1,43 @@
-# BookEase — Appointment & Booking Management System
+# BookEase — Appointment & Booking Management
 
-BookEase is a modern, calendar-first appointment and booking management web application designed with a calm soft-lavender, light-blue, and crisp-white visual language.
+**Live Demo:** https://bookeasybt.netlify.app
 
-## Features
+BookEase is an appointment scheduling and booking management application designed for service-based businesses such as salons, consultants, clinics and other appointment-driven organisations.
 
-- **Interactive Schedule Calendar (Centrepiece)**:
-  - **Day View**: Multi-specialist timeline columns showing working hours, open 30-minute booking slots, and colour-coded appointment blocks.
-  - **Week View**: 7-day schedule grid with overlap-aware appointment cards and click-to-book empty slots.
-  - **Month View**: Monthly overview with quick day switching and direct booking actions.
-  - **Side Rail**: Interactive mini-month navigator, live staff availability roster with specialist filtering, and an appointment detail slide-over drawer.
-- **Dashboard**: Summary metrics for today's appointments, upcoming bookings, completions, cancellations, total customers, today's revenue (`₦`), a 7-day appointment trend chart, recent bookings, and staff availability.
-- **Appointments Ledger**: Searchable, filterable table with status tabs, date/staff filters, and quick actions to create, edit, reschedule, complete, or cancel bookings.
-- **New Booking Studio**: Clean booking workflow with inline customer creation, specialist eligibility filtering, live conflict prevention, available time slot selection, and a booking confirmation summary.
-- **Customers**: Client directory with contact details, notes, total appointments, total spending (`₦`), and full booking history drawers.
-- **Services**: Categorised service catalog (Beauty & Skin, Hair & Styling, Wellness & Therapy, Grooming, Business & Advisory) with staff assignments, pricing, duration, and active/paused toggles.
-- **Staff**: Specialist profiles with studio photography, working hours, availability selectors, and individual upcoming schedules.
-- **Payments**: Simulated transaction tracking for Card, Bank Transfer, and Cash payments with status updates and payment recording.
-- **Reports**: Booking & revenue trends, most popular services, completion and cancellation rates, and staff performance leaderboards.
-- **Settings**: Business contact details, opening hours, scheduling intervals, conflict protection toggles, and currency configuration (defaulting to Nigerian Naira `₦`).
+### Key Features
+- Interactive appointment calendar.
+- Day, week and month views.
+- Appointment creation and scheduling.
+- Customer management.
+- Service management.
+- Staff profiles and availability.
+- Appointment status tracking.
+- Payment records.
+- Booking and revenue reports.
 
-## Technologies
+### Technology
+React · Vite · JavaScript · Tailwind CSS · Lucide React
 
-- **React 19** + **TypeScript**
-- **Vite**
-- **Tailwind CSS v4**
-- **Lucide React** icons
+### AI-Assisted Development
 
-## Setup Instructions
+AI-assisted development was used to accelerate the creation of BookEase, with detailed prompts guiding the application structure, calendar experience, booking workflows and visual design.
 
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
+I directed the development process, evaluated the generated interface, reviewed the functionality and refined the application to create a coherent scheduling experience.
 
-2. Start the development server:
-   ```bash
-   npm run dev
-   ```
+I focused on using AI effectively to translate business requirements into a usable application while applying human judgement to the design and development process.
 
-3. Build for production:
-   ```bash
-   npm run build
-   ```
+### Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+To create a production build:
+
+```bash
+npm run build
+```
+:::
